@@ -1,0 +1,14 @@
+cargo :     Checking proof-of-effort v0.1.0 (C:\Us
+ers\chaya\OneDrive\Desktop\coding\steller\proofOfE
+ffort\contracts\proof_of_effort)
+At line:1 char:1
++ cargo check --tests --message-format=short 2>&1 
+| Out-File -FilePath  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (     
+   Checking pr...roof_of_effort):String) [], Rem  
+  oteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    Finished `dev` profile [unoptimized + 
+debuginfo] target(s) in 1.70s

@@ -1,0 +1,28 @@
+cargo :     Checking proof-of-effort v0.1.0 (C:\Us
+ers\chaya\OneDrive\Desktop\coding\steller\proofOfE
+ffort\contracts\proof_of_effort)
+At line:1 char:1
++ cargo check --message-format=short 2>&1 | 
+Out-File -FilePath check_fi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (     
+   Checking pr...roof_of_effort):String) [], Rem  
+  oteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+contracts\proof_of_effort\src\lib.rs:55:22: 
+warning: use of deprecated method 
+`soroban_sdk::events::Events::publish`: use the 
+#[contractevent] macro on a contract event type
+contracts\proof_of_effort\src\lib.rs:85:22: 
+warning: use of deprecated method 
+`soroban_sdk::events::Events::publish`: use the 
+#[contractevent] macro on a contract event type
+contracts\proof_of_effort\src\lib.rs:113:26: 
+warning: use of deprecated method 
+`soroban_sdk::events::Events::publish`: use the 
+#[contractevent] macro on a contract event type
+warning: `proof-of-effort` (lib) generated 3 
+warnings
+    Finished `dev` profile [unoptimized + 
+debuginfo] target(s) in 0.98s

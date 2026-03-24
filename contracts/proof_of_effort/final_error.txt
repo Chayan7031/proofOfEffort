@@ -1,0 +1,106 @@
+cargo :     Checking proof-of-effort v0.1.0 (C:\Us
+ers\chaya\OneDrive\Desktop\coding\steller\proofOfE
+ffort\contracts\proof_of_effort)
+At line:1 char:1
++ cargo check --tests 2>&1 | Out-File -FilePath 
+final_error.txt -Encodi ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (     
+   Checking pr...roof_of_effort):String) [], Rem  
+  oteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+error[E0308]: mismatched types
+   --> contracts\proof_of_effort\src\lib.rs:55:36
+    |
+ 55 |         
+env.events().publish_event(RushCreated { id, 
+creator: creator.clone(), deadline });
+    |                      ------------- ^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+expected `&_`, found `RushCreated`
+    |                      |
+    |                      arguments to this 
+method are incorrect
+    |
+    = note: expected reference `&_`
+                  found struct `RushCreated`
+note: method defined here
+   --> C:\Users\chaya\.cargo\registry\src\index.cr
+ates.io-1949cf8c6b5b557f\soroban-sdk-25.3.0\src\ev
+ents.rs:105:12
+    |
+105 |     pub fn publish_event(&self, e: &(impl 
+Event + ?Sized)) {
+    |            ^^^^^^^^^^^^^
+help: consider borrowing here
+    |
+ 55 |         
+env.events().publish_event(&RushCreated { id, 
+creator: creator.clone(), deadline });
+    |                                    +
+
+error[E0308]: mismatched types
+   --> contracts\proof_of_effort\src\lib.rs:82:36
+    |
+ 82 |         
+env.events().publish_event(RushSubmitted { id, 
+proof: proof.clone() });
+    |                      ------------- 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+expected `&_`, found `RushSubmitted`
+    |                      |
+    |                      arguments to this 
+method are incorrect
+    |
+    = note: expected reference `&_`
+                  found struct `RushSubmitted`
+note: method defined here
+   --> C:\Users\chaya\.cargo\registry\src\index.cr
+ates.io-1949cf8c6b5b557f\soroban-sdk-25.3.0\src\ev
+ents.rs:105:12
+    |
+105 |     pub fn publish_event(&self, e: &(impl 
+Event + ?Sized)) {
+    |            ^^^^^^^^^^^^^
+help: consider borrowing here
+    |
+ 82 |         
+env.events().publish_event(&RushSubmitted { id, 
+proof: proof.clone() });
+    |                                    +
+
+error[E0308]: mismatched types
+   --> contracts\proof_of_effort\src\lib.rs:107:40
+    |
+107 |             
+env.events().publish_event(RushWon { id, winner: 
+rush.creator.clone() });
+    |                          ------------- 
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ 
+expected `&_`, found `RushWon`
+    |                          |
+    |                          arguments to this 
+method are incorrect
+    |
+    = note: expected reference `&_`
+                  found struct `RushWon`
+note: method defined here
+   --> C:\Users\chaya\.cargo\registry\src\index.cr
+ates.io-1949cf8c6b5b557f\soroban-sdk-25.3.0\src\ev
+ents.rs:105:12
+    |
+105 |     pub fn publish_event(&self, e: &(impl 
+Event + ?Sized)) {
+    |            ^^^^^^^^^^^^^
+help: consider borrowing here
+    |
+107 |             
+env.events().publish_event(&RushWon { id, winner: 
+rush.creator.clone() });
+    |                                        +
+
+For more information about this error, try `rustc 
+--explain E0308`.
+error: could not compile `proof-of-effort` (lib 
+test) due to 3 previous errors
